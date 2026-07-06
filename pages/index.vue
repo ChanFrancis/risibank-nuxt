@@ -30,7 +30,7 @@ import MoreButton from "~/components/ui/More.vue"
 import { PlusIcon } from "@heroicons/vue/24/solid"
 
 import ImageUploader from "@/components/ImageUploader.vue"
-import MemeRandom from "~/components/MemeRandom.vue"
+import MemeRandom from "~/components/memeRandom.vue"
 import type { Sticker } from "~/types/sticker"
 import { useSearchStore } from "~/stores/searchStore"
 import Modal from "~/components/ui/Modal.vue"
